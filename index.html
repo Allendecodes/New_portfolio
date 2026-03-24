@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Allen Joby - AI & Data Science Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">Allen Joby</div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Allen Joby</h1>
+            <p class="hero-subtitle">AI & Data Science Student</p>
+            <p class="hero-description">Transforming data into actionable insights through machine learning and data science</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">View My Work</a>
+                <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+            </div>
+        </div>
+        <div class="hero-background"></div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>I'm a passionate AI and Data Science student with a strong interest in building machine learning models that solve real-world problems. I specialize in predictive analytics, data preprocessing, and deploying interactive applications. My goal is to leverage data science to create meaningful solutions and drive business value through intelligent decision-making.</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <div class="stat-number">2+</div>
+                        <div class="stat-label">ML Projects</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">5+</div>
+                        <div class="stat-label">Technologies</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">100%</div>
+                        <div class="stat-label">Dedication</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            
+            <!-- Project 1: Customer Churn Prediction -->
+            <div class="project-card">
+                <div class="project-header">
+                    <h3 class="project-title">📊 Customer Churn Prediction App</h3>
+                    <div class="project-tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">Scikit-learn</span>
+                        <span class="tag">Streamlit</span>
+                        <span class="tag">ML</span>
+                    </div>
+                </div>
+                
+                <div class="project-description">
+                    <p>A Machine Learning project that predicts whether a customer is likely to churn based on key features like age, tenure, and monthly charges. Built using <strong>Python, Scikit-learn, and Streamlit</strong>, and deployed as an interactive web app.</p>
+                </div>
+
+                <div class="project-section">
+                    <h4 class="project-section-title">🚀 Project Overview</h4>
+                    <p>Customer churn prediction helps businesses identify customers who are likely to leave. This project builds a classification model to predict churn and provides a simple UI for real-time predictions.</p>
+                </div>
+
+                <div class="project-section">
+                    <h4 class="project-section-title">🧠 Machine Learning Workflow</h4>
+                    <ul class="workflow-list">
+                        <li><strong>Data Preprocessing:</strong> Selected relevant features (Age, Gender, Tenure, MonthlyCharges) and encoded categorical data</li>
+                        <li><strong>Feature Engineering:</strong> Converted categorical variables into numerical format for sklearn compatibility</li>
+                        <li><strong>Train-Test Split:</strong> Split dataset into training and testing sets</li>
+                        <li><strong>Feature Scaling:</strong> Used StandardScaler to normalize feature values</li>
+                        <li><strong>Model Training:</strong> Trained Logistic Regression, KNN, SVC, and Random Forest models</li>
+                        <li><strong>Hyperparameter Tuning:</strong> Used GridSearchCV with cross-validation for optimization</li>
+                        <li><strong>Model Evaluation:</strong> Evaluated using accuracy scores and selected the best performer</li>
+                        <li><strong>Deployment:</strong> Saved model with joblib and deployed using Streamlit</li>
+                    </ul>
+                </div>
+
+                <div class="project-section">
+                    <h4 class="project-section-title">🖥️ Streamlit App Features</h4>
+                    <ul class="features-list">
+                        <li>Interactive sliders for user input</li>
+                        <li>Real-time churn prediction</li>
+                        <li>Clean and intuitive UI</li>
+                        <li>Fast inference using trained model</li>
+                    </ul>
+                </div>
+
+                <div class="project-section">
+                    <h4 class="project-section-title">📂 Project Structure</h4>
+                    <pre class="code-block">Churn_New/
+├── app.py                  # Streamlit app
+├── notebook.ipynb         # Model training & experiments
+├── customer_churn_data.csv
+├── model.pkl              # Trained ML model
+├── scaler.pkl             # Saved scaler
+└── README.md</pre>
+                </div>
+
+                <div class="project-section">
+                    <h4 class="project-section-title">⚙️ Installation & Setup</h4>
+                    <ol class="setup-list">
+                        <li>Clone the repository: <code>git clone https://github.com/Allendecodes/churn-prediction.git</code></li>
+                        <li>Create virtual environment: <code>python -m venv .venv</code></li>
+                        <li>Activate it: <code>source .venv/bin/activate</code> (Mac/Linux)</li>
+                        <li>Install dependencies: <code>pip install -r requirements.txt</code></li>
+                        <li>Run: <code>streamlit run app.py</code></li>
+                    </ol>
+                </div>
+
+                <div class="project-section">
+                    <h4 class="project-section-title">⚠️ Limitations & 🔥 Future Improvements</h4>
+                    <p><strong>Current Limitations:</strong> Limited features, missing Contract type, Internet service, and Tech support.</p>
+                    <p><strong>Future Improvements:</strong> Add more features, use XGBoost/LightGBM, add probability scores, improve UI/UX, deploy on Streamlit Cloud.</p>
+                </div>
+
+                <div class="project-section">
+                    <h4 class="project-section-title">🧪 Tech Stack</h4>
+                    <p>Python • Pandas • NumPy • Scikit-learn • Streamlit • Joblib</p>
+                </div>
+            </div>
+
+            <!-- Project 2: Student Performance Predictor -->
+            <div class="project-card">
+                <div class="project-header">
+                    <h3 class="project-title">🎓 Student Performance Predictor</h3>
+                    <div class="project-tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">Logistic Regression</span>
+                        <span class="tag">Scikit-learn</span>
+                        <span class="tag">Pandas</span>
+                    </div>
+                </div>
+                
+                <div class="project-description">
+                    <p>A machine learning project using Logistic Regression to predict whether a student will pass or fail based on their study hours, sleep hours, and attendance. Built as a comprehensive data science pipeline with full model evaluation.</p>
+                </div>
+
+                <div class="project-section">
+                    <h4 class="project-section-title">📊 Project Highlights</h4>
+                    <ul class="features-list">
+                        <li>Classification model predicting student pass/fail outcomes</li>
+                        <li>Feature-based prediction: Study Hours, Sleep Hours, Attendance</li>
+                        <li>Complete ML pipeline with preprocessing and evaluation</li>
+                        <li>Comprehensive model evaluation with accuracy and confusion matrix</li>
+                    </ul>
+                </div>
+
+                <div class="project-section">
+                    <h4 class="project-section-title">🧬 ML Concepts Applied</h4>
+                    <ul class="workflow-list">
+                        <li><strong>Logistic Regression:</strong> Classification algorithm for binary outcomes</li>
+                        <li><strong>Label Encoding:</strong> Converting categorical variables to numerical format</li>
+                        <li><strong>Data Preprocessing:</strong> Cleaning and preparing data for modeling</li>
+                        <li><strong>Model Evaluation:</strong> Using accuracy scores and confusion matrices</li>
+                    </ul>
+                </div>
+
+                <div class="project-section">
+                    <h4 class="project-section-title">📁 Files Included</h4>
+                    <ul class="features-list">
+                        <li><strong>student_predictor.ipynb</strong> - Jupyter Notebook with complete code</li>
+                        <li><strong>student_performance.csv</strong> - Dataset used for training</li>
+                        <li><strong>accuracy_result.png</strong> - Accuracy screenshot</li>
+                        <li><strong>confusion_matrix.png</strong> - Confusion matrix result</li>
+                    </ul>
+                </div>
+
+                <div class="project-section">
+                    <h4 class="project-section-title">🛠️ Technologies Used</h4>
+                    <p>Python 3 • Pandas • Scikit-learn • Matplotlib • Jupyter Notebook</p>
+                </div>
+
+                <div class="project-section">
+                    <h4 class="project-section-title">▶️ How to Run</h4>
+                    <ol class="setup-list">
+                        <li>Open the notebook in Jupyter</li>
+                        <li>Run all cells sequentially</li>
+                        <li>View prediction results and accuracy metrics</li>
+                    </ol>
+                </div>
+
+                <div class="project-section">
+                    <h4 class="project-section-title">📚 Learning Outcomes</h4>
+                    <p>This project demonstrates a complete college ML mini-project showcasing data analysis, model building, and evaluation techniques in real-world scenarios.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Skills & Technologies</h2>
+            
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3 class="skill-category-title">💻 Programming Languages</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">Python</div>
+                        <div class="skill-item">SQL</div>
+                        <div class="skill-item">JavaScript</div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3 class="skill-category-title">🔧 Tools & Libraries</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">Scikit-learn</div>
+                        <div class="skill-item">Pandas</div>
+                        <div class="skill-item">NumPy</div>
+                        <div class="skill-item">Streamlit</div>
+                        <div class="skill-item">Jupyter Notebook</div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3 class="skill-category-title">🚀 Technologies</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">Machine Learning</div>
+                        <div class="skill-item">Data Analysis</div>
+                        <div class="skill-item">Data Visualization</div>
+                        <div class="skill-item">Feature Engineering</div>
+                        <div class="skill-item">Model Deployment</div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3 class="skill-category-title">💡 Specialized Skills</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">Predictive Analytics</div>
+                        <div class="skill-item">Classification Models</div>
+                        <div class="skill-item">Data Preprocessing</div>
+                        <div class="skill-item">Real-World Problem Solving</div>
+                        <div class="skill-item">Algorithm Optimization</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Let's Connect</h2>
+            <p class="contact-intro">I'm always interested in hearing about new projects and opportunities. Feel free to reach out!</p>
+            
+            <div class="contact-grid">
+                <a href="mailto:allenjoby29@gmail.com" class="contact-card email-card">
+                    <i class="fas fa-envelope"></i>
+                    <h3>Email</h3>
+                    <p>allenjoby29@gmail.com</p>
+                </a>
+
+                <a href="https://www.linkedin.com/in/allenjoby" target="_blank" class="contact-card linkedin-card">
+                    <i class="fab fa-linkedin"></i>
+                    <h3>LinkedIn</h3>
+                    <p>Connect with me</p>
+                </a>
+
+                <a href="https://github.com/Allendecodes" target="_blank" class="contact-card github-card">
+                    <i class="fab fa-github"></i>
+                    <h3>GitHub</h3>
+                    <p>View my repositories</p>
+                </a>
+            </div>
+
+            <div class="social-links">
+                <a href="mailto:allenjoby29@gmail.com" class="social-icon" title="Email">
+                    <i class="fas fa-envelope"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/allenjoby" target="_blank" class="social-icon" title="LinkedIn">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="https://github.com/Allendecodes" target="_blank" class="social-icon" title="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Allen Joby. All rights reserved. | Built with passion for AI & Data Science</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
